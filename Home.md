@@ -12,7 +12,7 @@ The objective of this project is to create a simplified version of a microbloggi
 
 ## Getting Started
 
-To run the services read the [README](../README.md) file.
+To run the services read the [README](../blob/develop/README.md) file.
 
 ## API Reference
 
