@@ -10,6 +10,10 @@ The objective of this project is to create a simplified version of a microbloggi
 2. Follow: Users can follow other users.
 3. Timeline: Users can view their own timelines.
 
+## Architecture
+
+Take a look at the [architecture](architecture) overview.
+
 ## Getting Started
 
 To run the services read the [README](../blob/develop/README.md) file.
