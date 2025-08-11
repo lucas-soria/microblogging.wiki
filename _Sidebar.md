@@ -1,4 +1,4 @@
-- [Home](/)
+- [Home](home.md)
 - [Assumptions](assumptions.md)
 - [Architecture](architecture.md)
 - API Documentation
