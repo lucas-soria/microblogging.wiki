@@ -1,5 +1,5 @@
 This architecture is a microservices architecture that allows users to post tweets, follow users and view their own timelines.
-It is based on the assumptions defined in the [intro.md](intro.md) file.
+It is based on the assumptions defined in the [Home](Home) file.
 
 The system is has 4 main services:
 
