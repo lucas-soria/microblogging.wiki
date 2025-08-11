@@ -1,10 +1,10 @@
 - [Home](home)
-- [Assumptions](assumptions.md)
-- [Architecture](architecture.md)
+- [Assumptions](assumptions)
+- [Architecture](architecture)
 - API Documentation
-  - [Feed Service](api/feed.md)
-  - [Tweets Service](api/tweets.md)
-  - [Users Service](api/users.md)
-  - [Analytics Service](api/analytics.md)
+  - [Feed Service](feed)
+  - [Tweets Service](tweets)
+  - [Users Service](users)
+  - [Analytics Service](analytics)
 - Deployment
-  - [Kubernetes](deployment/kubernetes.md)
+  - [Kubernetes](kubernetes)
