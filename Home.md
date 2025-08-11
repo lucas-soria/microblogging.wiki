@@ -25,7 +25,7 @@ Explore the API documentation for each service:
 
 ## K8S useful commands
 
-- [Kubernetes](deployment%20kubernetes)
+- [Kubernetes](Kubernetes%20Deployment)
 
 ## Assumptions
 
