@@ -7,4 +7,4 @@
   - [Users Service](users)
   - [Analytics Service](analytics)
 - Deployment
-  - [Kubernetes](kubernetes)
+  - [Kubernetes](kubernetes deployment)
