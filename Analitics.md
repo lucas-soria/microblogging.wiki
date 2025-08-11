@@ -1,5 +1,3 @@
-# Analytics Service API
-
 ## Overview
 The Analytics Service processes events and provides insights about users activity. Most interactions happen asynchronously via Kafka events.
 
