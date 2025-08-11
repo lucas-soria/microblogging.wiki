@@ -12,22 +12,22 @@ The objective of this project is to create a simplified version of a microbloggi
 
 ## Getting Started
 
-To run the services read the [README](../../README.md) file.
+To run the services read the [README](../README.md) file.
 
 ## API Reference
 
 Explore the API documentation for each service:
 
-- [Feed Service](api/feed.md)
-- [Tweets Service](api/tweets.md)
-- [Users Service](api/users.md)
-- [Analytics Service](api/analytics.md)
+- [Feed Service](feed)
+- [Tweets Service](tweets)
+- [Users Service](users)
+- [Analytics Service](analytics)
 
 ## K8S useful commands
 
-- [Kubernetes](deployment/kubernetes.md)
+- [Kubernetes](deployment%20kubernetes)
 
 ## Assumptions
 
-- [Assumptions](assumptions.md)
+- [Assumptions](assumptions)
 
