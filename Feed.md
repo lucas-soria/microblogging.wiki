@@ -1,5 +1,3 @@
-# Feed Service API
-
 ## Overview
 The Feed Service provides the user timeline.
 
