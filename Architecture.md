@@ -10,7 +10,7 @@ The system is has 4 main services:
 
 The system has 2 main databases:
 
-- Tweets DB: Stores the tweets of users.
+- Tweets DB: Stores the tweets of users. It has a replica for read operations.
 - Users DB: Stores the users of the system.
 - (extra database) Events DB: Stores the events of the system for future processing.
 
@@ -135,3 +135,12 @@ flowchart TD
 - **Write Amplification**: Minimized by only pushing to active followers.
 - **Read Optimization**: Pre-calculated timelines reduce database load.
 - **Freshness**: Hybrid model ensures a balance between performance and content freshness.
+
+## Database Engine
+
+| Component | Database Type | Engine | Justification |
+| --- | --- | --- | --- |
+| Tweets DB | NoSQL | Cassandra | Read scalability |
+| Users DB  | Relational DB | PostgreSQL | Store user info + relationships (maybe graph DB to manage relationships and social connections or recomendations) |
+| Events DB | NoSQL | BigQuery | Optimized for complex queries |
+| Redis Caches | In-memory Key-Value Store | Redis | Low latency, fast cache updates |
